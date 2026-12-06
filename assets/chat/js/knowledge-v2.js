@@ -49,7 +49,8 @@
       <p><strong>Gio Tools (2026 — PWA en ligne)</strong><br>Boîte à outils installable avec création de CV, lettres de motivation, signatures, QR Codes, devis et factures.</p>
       <div class="chat-project-thumb"><img src="${assetBase}/img/projet-erica-glow.jpg" alt="PWA Érica Glow" loading="lazy"></div>
       <p><strong>Érica Glow (2026 — projet client en ligne)</strong><br>PWA mobile-first de beauté avec catalogue de prestations, installation sur téléphone et réservation sans compte.</p>
-      <p><strong>MR. PRONTO (2026 — plateforme en ligne)</strong><br>PWA mobile-first de services techniques en Angola avec réservation, commande et suivi d’intervention. Le projet continue d’évoluer vers sa version finale.</p>
+      <div class="chat-project-thumb"><img src="${assetBase}/img/projet-mr-pronto.jpg" alt="Application MR. PRONTO" loading="lazy"></div>
+      <p><strong>MR. PRONTO (2026 — plateforme en ligne)</strong><br>PWA mobile-first de services techniques en Angola avec réservation, commande et suivi d’intervention. Le projet continue d’évoluer vers sa version finale. <a href="https://www.mrpronto-ao.com/" target="_blank" rel="noopener">Voir le site officiel</a>.</p>
     `;
     projects.insertBefore(details, options || null);
   }
