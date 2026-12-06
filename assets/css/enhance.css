@@ -217,6 +217,22 @@
   border-radius: 24px;
 }
 
+.vx-demo-3 .project-gallery-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  border: 0;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: zoom-in;
+}
+
+.vx-demo-3 .project-gallery-card > span {
+  left: 18px;
+  bottom: 18px;
+}
+
 /* ---------- SOCIAL PILL WRAP SAFETY ---------- */
 .vx-demo-3 .social-pill {
   flex-wrap: wrap;
@@ -754,4 +770,108 @@
   .vx-demo-3 .works-feed-item,
   .vx-demo-3 .btn-magnetic { transition: none !important; transform: none !important; }
   .featured-media img { transition: none !important; transform: none !important; }
+}
+
+
+/* ---------- HOME HERO ACTIONS ---------- */
+.vx-demo-3 .hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.vx-demo-3 .hero-actions .btn {
+  min-height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  border-radius: 999px;
+  padding: 14px 22px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.45px;
+  text-decoration: none;
+}
+
+.vx-demo-3 .hero-cv-download {
+  box-shadow: 0 14px 32px rgba(var(--velixo-primary-rgb), 0.24);
+}
+
+.vx-demo-3 .hero-cv-download span {
+  padding: 4px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 9px;
+  letter-spacing: 0.8px;
+}
+
+.vx-demo-3 .hero-projects-link {
+  color: var(--velixo-text);
+  background: var(--velixo-card);
+  border: 1px solid var(--velixo-border);
+}
+
+.vx-demo-3 .hero-projects-link:hover,
+.vx-demo-3 .hero-projects-link:focus-visible {
+  color: var(--velixo-primary);
+  border-color: rgba(var(--velixo-primary-rgb), 0.45);
+  transform: translateY(-2px);
+}
+
+.vx-demo-3 .hero-actions + .stats-band {
+  margin-top: 42px;
+}
+
+@media (max-width: 575px) {
+  .vx-demo-3 .hero-actions {
+    align-items: stretch;
+  }
+
+  .vx-demo-3 .hero-actions .btn {
+    width: 100%;
+    min-height: 56px;
+  }
+}
+
+
+/* ---------- PERMANENT CV DOWNLOAD IN NAVIGATION ---------- */
+.vx-demo-3 .nav-cv-download {
+  color: var(--velixo-primary);
+  border-color: rgba(var(--velixo-primary-rgb), 0.3);
+}
+
+.vx-demo-3 .nav-cv-download:hover,
+.vx-demo-3 .nav-cv-download:focus-visible {
+  color: #fff;
+}
+
+@media (max-width: 400px) {
+  .vx-demo-3 .sidebar-right-vx {
+    bottom: max(10px, env(safe-area-inset-bottom));
+    gap: 0;
+    padding: 7px 8px;
+  }
+
+  .vx-demo-3 .sidebar-nav {
+    gap: 5px;
+  }
+
+  .vx-demo-3 .nav-item,
+  .vx-demo-3 .control-btn,
+  .vx-demo-3 .chat-toggle-mobile {
+    width: 40px;
+    height: 40px;
+    border-radius: 14px;
+    font-size: 17px;
+  }
+
+  .vx-demo-3 .sidebar-footer {
+    padding-left: 8px;
+    margin-left: 4px;
+  }
 }
