@@ -153,6 +153,14 @@
     button.addEventListener("click", () => {
       const gallery = (button.dataset.gallery || "").split("|").filter(Boolean);
       if (!gallery.length || typeof window.openMasterModal !== "function") return;
+
+      // The shared modal is initially rendered inside the hidden chat overlay.
+      // Move it to <body> so project galleries remain visible even when chat is closed.
+      const modal = document.getElementById("master-modal");
+      if (modal && modal.parentElement !== document.body) {
+        document.body.appendChild(modal);
+      }
+
       window.openMasterModal({ mediaType: "gallery", gallery });
     });
   });
