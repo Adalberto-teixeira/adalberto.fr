@@ -31,7 +31,7 @@
 
   const projects = document.querySelector('[data-flow-id="projets"]');
   appendTriggers(projects, [
-    "gio tools", "giotools", "erica glow", "erica", "pwa", "reservation en ligne",
+    "gio tools", "giotools", "erica glow", "erica", "mr pronto", "mr. pronto", "mrpronto", "pwa", "reservation en ligne",
     "quels projets utilisent react", "projets recents", "projets clients"
   ]);
   if (projects && !projects.querySelector("[data-project-v2]")) {
@@ -49,6 +49,7 @@
       <p><strong>Gio Tools (2026 — PWA en ligne)</strong><br>Boîte à outils installable avec création de CV, lettres de motivation, signatures, QR Codes, devis et factures.</p>
       <div class="chat-project-thumb"><img src="${assetBase}/img/projet-erica-glow.jpg" alt="PWA Érica Glow" loading="lazy"></div>
       <p><strong>Érica Glow (2026 — projet client en ligne)</strong><br>PWA mobile-first de beauté avec catalogue de prestations, installation sur téléphone et réservation sans compte.</p>
+      <p><strong>MR. PRONTO (2026 — plateforme en ligne)</strong><br>PWA mobile-first de services techniques en Angola avec réservation, commande et suivi d’intervention. Le projet continue d’évoluer vers sa version finale.</p>
     `;
     projects.insertBefore(details, options || null);
   }
@@ -65,8 +66,8 @@
   const chatInput = document.getElementById("chat-input");
   const footerText = document.getElementById("chat-footer-text");
   if (introTitle) introTitle.innerHTML = "Je suis <span>l’assistant hybride</span>";
-  if (introQuote) introQuote.textContent = "Posez une question libre sur son parcours, ses compétences ou ses projets : je réponds naturellement et sans inventer.";
-  if (introSignature) introSignature.textContent = "IA du CV · réponses vérifiées";
-  if (chatInput) chatInput.placeholder = "Posez votre question sur Adalberto…";
-  if (footerText) footerText.innerHTML = '<i class="fa-solid fa-sparkles"></i> IA pour les questions libres · réponses rapides disponibles hors ligne';
+  if (introQuote) introQuote.textContent = "Posez une question sur son parcours, ses projets ou la technologie : je réponds naturellement, tout en séparant les faits du CV des explications générales.";
+  if (introSignature) introSignature.textContent = "Assistant CV & technologie · réponses encadrées";
+  if (chatInput) chatInput.placeholder = "Question sur Adalberto ou la technologie…";
+  if (footerText) footerText.innerHTML = '<i class="fa-solid fa-sparkles"></i> CV, projets & technologie · réponses IA encadrées';
 })();
