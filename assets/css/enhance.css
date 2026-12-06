@@ -821,3 +821,41 @@
     min-height: 56px;
   }
 }
+
+
+/* ---------- PERMANENT CV DOWNLOAD IN NAVIGATION ---------- */
+.vx-demo-3 .nav-cv-download {
+  color: var(--velixo-primary);
+  border-color: rgba(var(--velixo-primary-rgb), 0.3);
+}
+
+.vx-demo-3 .nav-cv-download:hover,
+.vx-demo-3 .nav-cv-download:focus-visible {
+  color: #fff;
+}
+
+@media (max-width: 400px) {
+  .vx-demo-3 .sidebar-right-vx {
+    bottom: max(10px, env(safe-area-inset-bottom));
+    gap: 0;
+    padding: 7px 8px;
+  }
+
+  .vx-demo-3 .sidebar-nav {
+    gap: 5px;
+  }
+
+  .vx-demo-3 .nav-item,
+  .vx-demo-3 .control-btn,
+  .vx-demo-3 .chat-toggle-mobile {
+    width: 40px;
+    height: 40px;
+    border-radius: 14px;
+    font-size: 17px;
+  }
+
+  .vx-demo-3 .sidebar-footer {
+    padding-left: 8px;
+    margin-left: 4px;
+  }
+}
